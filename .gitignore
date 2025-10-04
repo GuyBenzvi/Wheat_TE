@@ -1,0 +1,35 @@
+
+
+# R and RStudio
+.Rhistory
+.RData
+.Rproj.user/
+.Ruserdata
+*.Rproj
+
+# ---- Raw and large data ----
+data/raw/
+data/private/
+*.fastq
+*.bam
+*.sam
+*.vcf
+*.gz
+*.fa
+*.fasta
+*.bed
+*.tsv
+
+
+# Output
+results/
+data/raw/
+*.html
+*.pdf
+*.zip
+*.csv
+*.rds
+
+# renv
+renv/library/
+renv/staging/
